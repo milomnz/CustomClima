@@ -1,0 +1,19 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    box-shadow: 20px;
+}
+
+/* Estilo adicional para recordatorios */
+.reminder-card {
+    transition: transform 0.2s;
+}
+
+.reminder-card:hover {
+    transform: scale(1.02);
+}
